@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion - Résidence Al Amal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<!-- font icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+    <div class="login-container" id="loginCard">
+        <h2>Connexion</h2>
+        <div class="input-group">
+            <input type="text" placeholder="Nom d'utilisateur">
+        </div>
+        <div class="input-group">
+            <input type="password" placeholder="Mot de passe">
+        </div>
+        <div class="input-group">
+            <select>
+                <option>Resident</option>
+                <option>Admin</option>
+                <option>Propriétaire</option>
+            </select>
+        </div>
+        
+        <button class="btn-submit">Se connecter</button>
+
+        <!-- <div class="divider">Ou se connecter avec</div> -->
+         <div class="or_tn">
+            <div class="border-1"></div>
+             <p>or</p>
+            <div class="border-1"></div>
+         </div>
+        
+        <div class="social-links">
+            <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://google.com" target="_blank"><i class="fab fa-google"></i></a>
+            <a href="https://apple.com" target="_blank"><i class="fab fa-apple"></i></a>
+        </div>
+
+        <div class="footer-links">
+            <p><a href="#" onclick="showPage('forgotCard')">Mot de passe oublié ?</a></p>
+            <p>Pas encore de compte ? <span onclick="showPage('signupCard')">S'inscrire</span></p>
+        </div>
+
+        <div class="copyright">© 2025 Résidence Al Amal</div>
+    </div>
+
+    <div class="login-container hidden" id="signupCard">
+        <h2>Inscription</h2>
+        <form id="signupForm">
+            <div class="input-group">
+                <input type="text" placeholder="Nom complet" required>
+            </div>
+            <div class="input-group">
+                <input type="email" placeholder="E-mail" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="s_pass" placeholder="Mot de passe" required>
+            </div>
+            <div class="input-group">
+                <input type="password" id="s_confirm" placeholder="Confirmer le mot de passe" required>
+            </div>
+            
+            <p class="error-msg" id="passError">Les mots de passe ne correspondent pas!</p>
+            
+            <button type="submit" class="btn-primary btn-submit">S'inscrire</button>
+        </form>
+
+        <div class="footer-links">
+            <p>Déjà un compte ? <span onclick="showPage('loginCard')">Se connecter</span></p>
+        </div>
+    </div>
+
+    <div class="login-container hidden" id="forgotCard">
+        <h2>Récupération</h2>
+        <p style="font-size: 13px; color: #666; margin-bottom: 20px;">Entrez votre e-mail pour réinitialiser votre mot de passe.</p>
+        <div class="input-group">
+            <input type="email" placeholder="votre-email@exemple.com">
+        </div>
+        <button class="btn-submit" onclick="alert('Lien envoyé !')">Envoyer le lien</button>
+        
+        <div class="footer-links">
+            <p><span onclick="showPage('loginCard')">Retour à la connexion</span></p>
+        </div>
+    </div>
+ <script src="script.js"></script>
+</body>
+</html>
